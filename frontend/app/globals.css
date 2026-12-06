@@ -1,0 +1,60 @@
+:root {
+  --font-geist: "Geist Variable";
+  --font-inter: "Inter Variable";
+  /* Accessible application density. Component internals remain owned by Arc. */
+  --text-base: 1rem;
+  --text-sm: 0.875rem;
+  --text-field: 1rem;
+  --control-height-md: 2.75rem;
+  --control-height-lg: 3rem;
+  --shadow-resting: none;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--leading-body);
+  color: var(--foreground);
+  background: var(--background);
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1 {
+  font-family: var(--font-display);
+  font-size: var(--text-4xl);
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
+  font-weight: 500;
+}
+h2 {
+  font-size: var(--text-xl);
+  line-height: var(--leading-body);
+  letter-spacing: var(--tracking-body);
+  font-weight: 500;
+}
+h3 {
+  font-size: var(--text-lg);
+  font-weight: 500;
+}
+strong {
+  font-weight: 500;
+}
+small {
+  font-size: var(--text-xs);
+}
+a {
+  color: inherit;
+}
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}

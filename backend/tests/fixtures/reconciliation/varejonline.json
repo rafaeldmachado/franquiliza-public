@@ -1,0 +1,46 @@
+{
+  "branches": [
+    {"id": 1, "nome": "Loja Recebimento", "documento": "01.234.567/0001-89"}
+  ],
+  "products": [
+    {
+      "id": 43, "codigoInterno": "SKU-EXEMPLO", "codigoSistema": "0043",
+      "codigoBarras": "7891234567895", "descricao": "Camiseta sintética",
+      "unidade": "UN", "metodoControle": "ESTOCAVEL", "ativo": true
+    },
+    {
+      "id": 44, "codigoInterno": "SKU-EXTRA", "codigoSistema": "0044",
+      "codigoBarras": "7891234567802", "descricao": "Camiseta extra",
+      "unidade": "UN", "metodoControle": "ESTOCAVEL", "ativo": true
+    }
+  ],
+  "purchase_orders": [
+    {
+      "id": 141, "idEntidade": 1, "numeroPedidoCompra": "QA-141", "status": "ABERTO",
+      "dataPedidoCompra": "17-11-2026 00:00:00",
+      "fornecedor": {"id": 175, "nome": "Fornecedor fictício", "documento": "12345678000195"},
+      "itens": [{"idProduto": 43, "produto": {"id": 43}, "quantidade": 4, "unidade": "UN", "quantidadeRecebida": 0}]
+    },
+    {
+      "id": 142, "idEntidade": 2, "numeroPedidoCompra": "OUTRA-LOJA", "status": "ABERTO",
+      "dataPedidoCompra": "17-11-2026 00:00:00", "itens": []
+    }
+  ],
+  "goods_invoices": [
+    {
+      "id": 193306, "entidade": {"id": 1}, "tipo": "ENTRADA", "status": "EMITIDO",
+      "chave": "35261112345678000195550010000000101000000103",
+      "numeroNotaFiscal": 10, "serie": 1, "data": "18-11-2026"
+    }
+  ],
+  "inbound_movements": [
+    {
+      "id": 124578, "entidade": {"id": 1}, "tipoEntrada": "COMPRA",
+      "numeroDocumento": "10", "data": "19-11-2026 12:00:00",
+      "notasFiscais": [{"idNotaFiscal": 193306, "tipoNotaFiscal": "MERCADORIA", "status": "EMITIDO"}],
+      "itensDisponiveis": [{"id": 1, "produto": {"id": 43}, "unidade": "Unidade", "quantidade": 1}],
+      "itensIndisponiveis": [{"id": 2, "produto": {"id": 43}, "unidade": "Unidade", "quantidade": 3}],
+      "itensNaoEstocaveis": [{"id": 3, "produto": {"id": 44}, "unidade": "Unidade", "quantidade": 8}]
+    }
+  ]
+}

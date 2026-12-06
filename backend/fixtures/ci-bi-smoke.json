@@ -1,0 +1,32 @@
+{
+  "manifest": {
+    "source_name": "Dados sintéticos de CI",
+    "start": "2026-11-17",
+    "end": "2026-11-18",
+    "captured_at": "2026-11-18T18:58:17-03:00"
+  },
+  "resources": {
+    "products": [{"id": 1, "descricao": "Produto sintético", "ativo": true}],
+    "customers": [{"id": 1, "nome": "Cliente sintético", "ativo": true}],
+    "sellers": [{"id": 1, "nome": "Vendedor sintético", "queue_eligible": true}],
+    "items": [{"idPedido": 1, "idProduto": 1, "quantidade": 2, "valorTotal": "80.00"}],
+    "orders": [
+      {
+        "id": 1,
+        "idCliente": 1,
+        "idRepresentante": 1,
+        "idEntidade": 1,
+        "data": "18/11/2026",
+        "horario": "10:00:00",
+        "valorTotal": "80.00",
+        "valorLiquido": "80.00"
+      }
+    ],
+    "order_history": [],
+    "receivables": [],
+    "payables": [],
+    "payment_schedules": [],
+    "bank_transactions": [],
+    "bank_history": []
+  }
+}

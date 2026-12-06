@@ -1,0 +1,94 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: franquiliza
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_DB: franquiliza
+    volumes: [postgres:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U franquiliza']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+    mem_limit: 2g
+  migrate:
+    build: ./backend
+    env_file: .env
+    command: [python, -m, app.migrate]
+    depends_on:
+      postgres: {condition: service_healthy}
+  api:
+    build: ./backend
+    env_file: .env
+    environment:
+      ANALYTICS_URL: http://analytics:8001
+      DATABASE_URL: postgresql+psycopg://franquiliza_app:${POSTGRES_PASSWORD}@postgres:5432/franquiliza
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+    restart: unless-stopped
+    mem_limit: 768m
+  worker:
+    build: ./backend
+    env_file: .env
+    command: [python, -m, app.worker]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+    restart: unless-stopped
+    mem_limit: 1g
+  analytics:
+    build: ./backend
+    env_file: .env
+    environment:
+      OMP_NUM_THREADS: '2'
+      ANALYTICS_DATA_DIR: /tmp/analytics
+    volumes: [analytics:/tmp/analytics]
+    command: [uvicorn, app.analytics_server:app, --host, 0.0.0.0, --port, '8001']
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+    restart: unless-stopped
+    mem_limit: 2g
+  web:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_DEMO_TOKEN: ${NEXT_PUBLIC_DEMO_TOKEN:-}
+        NEXT_PUBLIC_OIDC_AUTHORITY: ${NEXT_PUBLIC_OIDC_AUTHORITY}
+    environment:
+      API_URL: http://api:8000
+      HOSTNAME: 0.0.0.0
+    ports: ['127.0.0.1:3000:3000']
+    depends_on: [api, analytics]
+    restart: unless-stopped
+    mem_limit: 768m
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.2
+    command: [start-dev, --import-realm]
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KEYCLOAK_ADMIN_PASSWORD:?set KEYCLOAK_ADMIN_PASSWORD}
+      KC_DB: postgres
+      KC_DB_URL: jdbc:postgresql://postgres:5432/franquiliza
+      KC_DB_SCHEMA: keycloak
+      KC_DB_USERNAME: franquiliza
+      KC_DB_PASSWORD: ${POSTGRES_PASSWORD}
+    ports: ['127.0.0.1:8080:8080']
+    volumes: ['./infra/realm.json:/opt/keycloak/data/import/realm.json:ro']
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+    restart: unless-stopped
+    mem_limit: 1g
+  tests:
+    build: ./backend
+    profiles: [test]
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://franquiliza:${POSTGRES_PASSWORD}@postgres:5432/franquiliza_test
+    volumes: ['./backend/tests:/app/tests:ro']
+    command: [python, -m, pytest, -q, -p, no:cacheprovider]
+    depends_on:
+      postgres: {condition: service_healthy}
+volumes:
+  postgres:
+  analytics:

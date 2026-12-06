@@ -1,0 +1,29 @@
+"""Provider-neutral adapter contract. Pagination, auth and source semantics stay in adapters."""
+
+from dataclasses import dataclass
+from typing import Protocol
+
+
+@dataclass(frozen=True)
+class Page:
+    items: list[dict]
+    cursor: dict
+    complete: bool
+
+
+class Adapter(Protocol):
+    provider: str
+    mapping_version: int
+    default_resources: tuple[str, ...]
+
+    def resource_for(self, name): ...
+    def client(self, connection_id): ...
+    def fetch_page(
+        self, client, resource, branch_id, watermark, cursor, page_size
+    ) -> Page: ...
+    def in_scope(self, resource, item, branch_id) -> bool: ...
+    def external_key(self, resource, item) -> str: ...
+    def map_record(self, resource, item): ...
+    def child_resources(self, connection, resource, records) -> list[str]: ...
+    def project(self, db, connection, resource, mapped): ...
+    def is_enabled(self, connection, resource_name) -> bool: ...

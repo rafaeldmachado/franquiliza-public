@@ -1,0 +1,13 @@
+{
+  "brand": "milon",
+  "asset_origin": "https://example.com",
+  "mirror_prefix": "https://ik.imagekit.io/grupokyly/",
+  "selector": "$milon_color",
+  "remote_hosts": [
+    "grupokyly.vteximg.com.br",
+    "faststorelojamilon.vtexassets.com",
+    "sults-bucket.s3.amazonaws.com",
+    "uploader-vpsa-store.s3.amazonaws.com",
+    "uploader-vpsa-store.s3-sa-east-1.amazonaws.com"
+  ]
+}

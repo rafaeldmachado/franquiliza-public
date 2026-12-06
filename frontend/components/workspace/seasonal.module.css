@@ -1,0 +1,62 @@
+.stack,
+.pane {
+  display: grid;
+  min-inline-size: 0;
+  gap: var(--fq-grid-gap);
+}
+
+.tabs {
+  min-inline-size: 0;
+}
+
+.pane[hidden] {
+  display: none;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  align-items: end;
+  gap: var(--fq-grid-gap);
+}
+
+.actions,
+.context {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  min-inline-size: 0;
+}
+
+.actions {
+  justify-content: flex-end;
+}
+
+.actions > * {
+  max-inline-size: 100%;
+}
+
+.actions > span,
+.context > span {
+  flex: 1 1 12rem;
+  min-inline-size: 0;
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.context {
+  padding: 8px var(--fq-panel-padding);
+  border-block-end: 1px solid var(--border-subtle);
+}
+
+.rowHelp {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.gradeBalance {
+  display: block;
+  color: var(--text-secondary);
+}

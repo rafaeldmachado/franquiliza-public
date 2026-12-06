@@ -1,0 +1,36 @@
+.entries {
+  display: grid;
+  gap: var(--space-3);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.entries li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  padding-block: var(--space-3);
+  border-block-end: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+.entries li:last-child {
+  border-block-end: 0;
+}
+
+.entries strong,
+.entries small {
+  display: block;
+}
+
+.entries small,
+.muted {
+  color: var(--text-secondary);
+}
+
+.muted {
+  margin: 0;
+}

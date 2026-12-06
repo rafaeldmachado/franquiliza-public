@@ -1,0 +1,20 @@
+services:
+  caddy:
+    image: caddy:2-alpine
+    ports: ['${FQ_EDGE_BIND:-0.0.0.0}:80:80', '${FQ_EDGE_BIND:-0.0.0.0}:443:443', '${FQ_EDGE_BIND:-0.0.0.0}:443:443/udp']
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./sites:/etc/caddy/sites:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks: [edge]
+    restart: unless-stopped
+    mem_limit: 128m
+    cpus: 0.25
+networks:
+  edge:
+    external: true
+    name: franquiliza-edge
+volumes:
+  caddy_data:
+  caddy_config:

@@ -1,0 +1,112 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    # Query statistics for diagnosis: SELECT ... FROM pg_stat_statements.
+    command: [postgres, -c, shared_preload_libraries=pg_stat_statements]
+    environment:
+      POSTGRES_USER: franquiliza
+      POSTGRES_DB: franquiliza
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+    volumes: [postgres:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U franquiliza -d franquiliza']
+      interval: 5s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+    # The cgroup limit also caps the page cache that serves database reads.
+    mem_limit: ${DB_MEMORY:-2g}
+    cpus: ${DB_CPUS:-1.0}
+  migrate:
+    image: ${BACKEND_IMAGE:?}
+    env_file: ${STACK_ENV_FILE:?}
+    environment:
+      UPTIMEROBOT_API_KEY: ""
+      STOREFRONT_ANALYTICS_KEY: ""
+      STOREFRONT_ANALYTICS_EDGE_KEY: ""
+      STOREFRONT_IPSTACK_KEY: ""
+      STOREFRONT_POSTHOG_KEY: ""
+    command: [python, -m, app.migrate]
+    mem_limit: 512m
+    cpus: 0.5
+    depends_on:
+      postgres: {condition: service_healthy}
+  api:
+    image: ${BACKEND_IMAGE:?}
+    env_file: ./api.env
+    environment:
+      DATABASE_URL: postgresql+psycopg://franquiliza_app:${APP_DATABASE_PASSWORD:?}@postgres:5432/franquiliza
+      ANALYTICS_URL: http://analytics:8001
+      RELEASE_SHA: ${RELEASE_SHA:?}
+      ALLOW_DEMO_AUTH: 'false'
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health', timeout=5)"]
+      interval: 10s
+      timeout: 8s
+      retries: 30
+      start_period: 20s
+    restart: unless-stopped
+    mem_limit: ${API_MEMORY:-512m}
+    cpus: ${API_CPUS:-1.0}
+  analytics:
+    image: ${BACKEND_IMAGE:?}
+    env_file: ./analytics.env
+    environment:
+      ANALYTICS_DATA_DIR: /tmp/analytics
+      OMP_NUM_THREADS: '2'
+    volumes: [analytics:/tmp/analytics]
+    command: [uvicorn, app.analytics_server:app, --host, 0.0.0.0, --port, '8001']
+    restart: unless-stopped
+    mem_limit: ${ANALYTICS_MEMORY:-1g}
+    cpus: ${ANALYTICS_CPUS:-1.0}
+  worker:
+    image: ${BACKEND_IMAGE:?}
+    env_file: ./worker.env
+    command: [python, -m, app.worker]
+    restart: unless-stopped
+    mem_limit: ${WORKER_MEMORY:-512m}
+    cpus: ${WORKER_CPUS:-0.5}
+  web:
+    image: ${WEB_IMAGE:?}
+    environment:
+      API_URL: http://api:8000
+      HOSTNAME: 0.0.0.0
+    networks:
+      default:
+      edge:
+        aliases: ['fq-${STACK_SCOPE:?}-web']
+    restart: unless-stopped
+    mem_limit: ${WEB_MEMORY:-384m}
+    cpus: ${WEB_CPUS:-1.0}
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.2
+    command: [start, --import-realm]
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KEYCLOAK_ADMIN_PASSWORD:?}
+      KC_DB: postgres
+      KC_DB_URL: jdbc:postgresql://postgres:5432/franquiliza
+      KC_DB_SCHEMA: keycloak
+      KC_DB_USERNAME: franquiliza
+      KC_DB_PASSWORD: ${POSTGRES_PASSWORD}
+      KC_HOSTNAME: https://${AUTH_DOMAIN:?}
+      KC_HOSTNAME_STRICT: 'true'
+      KC_HTTP_ENABLED: 'true'
+      KC_PROXY_HEADERS: xforwarded
+      KC_HEALTH_ENABLED: 'true'
+      PREVIEW_OWNER_PASSWORD: ${PREVIEW_OWNER_PASSWORD:-}
+    volumes: ['${REALM_IMPORT_FILE:-./realm.json}:/opt/keycloak/data/import/realm.json:ro']
+    networks:
+      default:
+      edge:
+        aliases: ['fq-${STACK_SCOPE}-auth']
+    restart: unless-stopped
+    mem_limit: ${AUTH_MEMORY:-1g}
+    cpus: ${AUTH_CPUS:-1.0}
+networks:
+  edge:
+    external: true
+    name: franquiliza-edge
+volumes:
+  postgres:
+  analytics:

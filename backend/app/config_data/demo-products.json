@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Vestido Jardim",
+    "category": "Meninas",
+    "price": 189.9,
+    "stock": 12,
+    "variants": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "color": "#e8d5cf",
+    "published": true,
+    "description": "Conforto e delicadeza para todos os dias.",
+    "image": ""
+  },
+  {
+    "name": "Conjunto Aventura",
+    "category": "Meninos",
+    "price": 159.9,
+    "stock": 15,
+    "variants": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "color": "#d7dfd5",
+    "published": true,
+    "description": "Conforto e delicadeza para todos os dias.",
+    "image": ""
+  },
+  {
+    "name": "Body Algodão",
+    "category": "Bebê",
+    "price": 79.9,
+    "stock": 18,
+    "variants": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "color": "#e8dfca",
+    "published": true,
+    "description": "Conforto e delicadeza para todos os dias.",
+    "image": ""
+  },
+  {
+    "name": "Casaco Tricot",
+    "category": "Meninas",
+    "price": 229.9,
+    "stock": 21,
+    "variants": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "color": "#d9d7e8",
+    "published": true,
+    "description": "Conforto e delicadeza para todos os dias.",
+    "image": ""
+  }
+]

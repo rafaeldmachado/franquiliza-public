@@ -1,0 +1,23 @@
+.destinations {
+  display: grid;
+  width: min(100%, 28rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-panel);
+}
+
+.destination {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 8px 16px;
+  color: var(--foreground);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.destination + .destination { border-top: 1px solid var(--border); }
+.destination:hover { background: var(--fq-navigation-hover); }
+.destination:focus-visible { outline-offset: -3px; }
+.destination svg { flex-shrink: 0; color: var(--text-secondary); }
+.arrow { margin-inline-start: auto; }

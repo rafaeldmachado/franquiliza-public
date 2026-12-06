@@ -1,0 +1,184 @@
+.floor,
+.history {
+  display: grid;
+  gap: var(--space-4);
+  min-width: 0;
+}
+.floor button,
+.floor [role="combobox"],
+.signout {
+  min-height: 44px;
+}
+.next,
+.row,
+.historyItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+.checkin {
+  display: grid;
+  grid-template-columns: minmax(12rem, 19rem) max-content;
+  align-items: end;
+  gap: var(--space-3);
+  min-width: 0;
+}
+.sessionInfo {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+.storeOnMobile {
+  display: none;
+}
+.next {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-surface);
+  background: var(--surface-muted);
+  padding: var(--space-5);
+}
+.outcomes,
+.reasonSettings {
+  display: grid;
+  gap: var(--space-4);
+  min-width: 0;
+}
+.outcomeLabel {
+  margin-bottom: var(--space-2);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+.reasonLabel {
+  max-inline-size: min(24rem, calc(100vw - 8rem));
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.reasonSettings > button {
+  justify-self: start;
+}
+.reasonSettings h3,
+.reasonBreakdown h3 {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-base);
+}
+.reasonSettingsRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  align-items: end;
+  gap: var(--space-3);
+  margin: 0;
+  min-inline-size: 0;
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-surface);
+}
+.reasonSettingsRow legend {
+  max-inline-size: 100%;
+  padding-inline: var(--space-2);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.removeReason {
+  justify-self: start;
+}
+.reasonBreakdown {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: var(--space-4);
+  overflow-wrap: anywhere;
+}
+.next h2,
+.row h2 {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-base);
+}
+.nextPerson {
+  font-size: var(--text-lg);
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.rows,
+.history,
+.changes {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.row,
+.historyItem {
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--border);
+}
+.row:last-child,
+.historyItem:last-child {
+  border-bottom: 0;
+}
+.historyItem {
+  align-items: start;
+  overflow-wrap: anywhere;
+}
+.historyItem p,
+.changes {
+  margin: var(--space-2) 0 0;
+}
+.history {
+  gap: 0;
+}
+.historyTrigger {
+  justify-self: end;
+}
+.historyToolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.historyToolbar button {
+  margin-inline-start: auto;
+}
+.person,
+.actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.muted {
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+.position {
+  min-width: 2ch;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-secondary);
+}
+@media (max-width: 540px) {
+  .checkin,
+  .row,
+  .next {
+    width: 100%;
+  }
+  .checkin {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .next,
+  .row,
+  .historyItem {
+    gap: var(--space-2);
+  }
+}
+@media (max-width: 640px) {
+  .sessionInfo {
+    justify-content: space-between;
+  }
+  .storeOnMobile {
+    display: inline;
+  }
+}

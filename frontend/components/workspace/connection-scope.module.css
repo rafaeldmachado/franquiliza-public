@@ -1,0 +1,37 @@
+.form {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.count {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.resources {
+  max-block-size: min(18rem, 38dvh);
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  list-style: none;
+  border-block: 1px solid var(--border);
+}
+
+.resources li {
+  display: grid;
+  align-items: center;
+  min-block-size: 2.75rem;
+  padding-inline: var(--space-2);
+}
+
+.resources li + li {
+  border-block-start: 1px solid var(--border);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}

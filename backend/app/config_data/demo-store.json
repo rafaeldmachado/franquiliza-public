@@ -1,0 +1,11 @@
+{
+  "name": "Loja Demo",
+  "slug": "loja-demo",
+  "storefront_brand_id": "milon",
+  "settings": {
+    "address": "São Paulo — SP",
+    "hours": "Seg–Sáb 10h–22h · Dom 14h–20h",
+    "whatsapp": "5511000000000",
+    "instagram": "loja-demo"
+  }
+}

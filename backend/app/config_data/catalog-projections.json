@@ -1,0 +1,42 @@
+{
+  "pi-apparel": {
+    "size": {
+      "fields": [
+        "variant:TAMANHO"
+      ],
+      "fallback": "Único"
+    },
+    "color": {
+      "fields": [
+        "variant:COR"
+      ],
+      "fallback": ""
+    },
+    "category": {
+      "fields": [
+        "classification:CATEGORIA"
+      ],
+      "fallback": ""
+    },
+    "brand": {
+      "fields": [
+        "classification:MARCA"
+      ],
+      "fallback": ""
+    },
+    "collection": {
+      "fields": [
+        "classification:COLEÇÃO",
+        "classification:COLECAO"
+      ],
+      "fallback": ""
+    },
+    "gender": {
+      "fields": [
+        "classification:GÊNERO",
+        "classification:GENERO"
+      ],
+      "fallback": ""
+    }
+  }
+}

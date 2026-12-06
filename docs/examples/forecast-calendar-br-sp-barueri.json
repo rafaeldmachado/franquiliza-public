@@ -1,0 +1,33 @@
+{
+  "forecast_calendar": {
+    "prior_weights": {"new_year": 0.35, "christmas": 0.35},
+    "events": [
+      {"group": "new_year", "anchor": "fixed", "month": 1, "day": 1},
+      {"group": "christmas", "anchor": "fixed", "month": 12, "day": 25},
+      {"group": "eve", "anchor": "fixed", "month": 12, "day": 24},
+      {"group": "eve", "anchor": "fixed", "month": 12, "day": 31},
+      {"group": "carnival", "anchor": "easter", "offset": -47, "before": 1},
+      {"group": "ash_wednesday", "anchor": "easter", "offset": -46},
+      {"group": "good_friday", "anchor": "easter", "offset": -2},
+      {"group": "easter", "anchor": "easter"},
+      {"group": "holiday", "anchor": "easter", "offset": 60},
+      {"group": "holiday", "anchor": "fixed", "month": 4, "day": 21},
+      {"group": "holiday", "anchor": "fixed", "month": 5, "day": 1},
+      {"group": "holiday", "anchor": "fixed", "month": 6, "day": 24},
+      {"group": "holiday", "anchor": "fixed", "month": 7, "day": 9},
+      {"group": "holiday", "anchor": "fixed", "month": 9, "day": 7},
+      {"group": "holiday", "anchor": "fixed", "month": 11, "day": 2},
+      {"group": "holiday", "anchor": "fixed", "month": 11, "day": 15},
+      {"group": "holiday", "anchor": "fixed", "month": 11, "day": 20},
+      {"group": "mothers_day", "anchor": "weekday", "month": 5, "weekday": 6, "week": 2},
+      {"group": "fathers_day", "anchor": "weekday", "month": 8, "weekday": 6, "week": 2},
+      {"group": "black_friday", "anchor": "weekday", "month": 11, "weekday": 3, "week": 4, "offset": 1},
+      {"group": "childrens_day", "anchor": "fixed", "month": 10, "day": 12},
+      {"group": "pre_mothers", "anchor": "weekday", "month": 5, "weekday": 6, "week": 2, "offset": -1, "before": 2},
+      {"group": "pre_fathers", "anchor": "weekday", "month": 8, "weekday": 6, "week": 2, "offset": -1, "before": 2},
+      {"group": "pre_black", "anchor": "weekday", "month": 11, "weekday": 3, "week": 4, "before": 1},
+      {"group": "pre_children", "anchor": "fixed", "month": 10, "day": 12, "offset": -1, "before": 6},
+      {"group": "pre_christmas", "anchor": "fixed", "month": 12, "day": 25, "offset": -1, "before": 7}
+    ]
+  }
+}

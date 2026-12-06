@@ -1,0 +1,713 @@
+{
+  "reviewed_on": "2026-11-18",
+  "source": "Authenticated Grafana UI exports; configuration only, no query result rows or current variable values retained.",
+  "dashboards": [
+    {
+      "title": "Working Capital",
+      "uid": "01dd8fb9-7334-44ea-a8cf-ac61c2adbbdd",
+      "version": 13,
+      "export_sha256": "12405b5a91e26c1818c2f312d81368e179772cbb530d6f7edd1702da0131f1b8",
+      "panels": [
+        {
+          "id": 2,
+          "title": "New panel",
+          "type": "timeseries",
+          "topics": [
+            "working-capital",
+            "cash",
+            "receivables",
+            "payables"
+          ],
+          "query_sha256": "a3bf8460e9bbde054c74e9c06f55b57b5ccc73f4aadfacccf436867a162dd2a0"
+        }
+      ]
+    },
+    {
+      "title": "Tabelão",
+      "uid": "adpmsjl",
+      "version": 68,
+      "export_sha256": "a42951d9daa90e1b76061458961ea6fbd3878efb1afa903bb8bf81c391e196c2",
+      "panels": [
+        {
+          "id": 5,
+          "title": "Clientes novos vs recorrentes (Valor)",
+          "type": "barchart",
+          "topics": [
+            "customers"
+          ],
+          "query_sha256": "fd16f2cc325a7ac1975ca3bcf9d4991f43ce3a4c87b979fef4e276b94b000727"
+        },
+        {
+          "id": 6,
+          "title": "Clientes novos vs recorrentes (# pedidos)",
+          "type": "barchart",
+          "topics": [
+            "customers"
+          ],
+          "query_sha256": "fd16f2cc325a7ac1975ca3bcf9d4991f43ce3a4c87b979fef4e276b94b000727"
+        },
+        {
+          "id": 19,
+          "title": "For excel pivot table (vendas periodo selecionado e estoque final do periodo selecionado)",
+          "type": "table",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": "4de05ccba20b3b30e6e6a5f9c20d9798670277b05b75f6b2ec391890bd570148"
+        },
+        {
+          "id": 20,
+          "title": "For excel pivot table (vendas periodo selecionado e estoque final do periodo selecionado; mes a mes)",
+          "type": "table",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": "a51d3c9bfac809e9a7b4cc7956ee35542082c2d3a02ee2acc2fc8ad889fe75f4"
+        },
+        {
+          "id": 21,
+          "title": "Estoque remanescente (conforme FIFO)",
+          "type": "table",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": "9740ed98150ee501ecbab9751b5a0e26a455c3e8eb9eacd2febcff8a2b2b755d"
+        },
+        {
+          "id": 22,
+          "title": "Estoque remanescente (conforme FIFO)",
+          "type": "barchart",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 23,
+          "title": "Estoque remanescente (conforme FIFO)",
+          "type": "barchart",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 4,
+          "title": "New panel",
+          "type": "table",
+          "topics": [
+            "customers"
+          ],
+          "query_sha256": "5b63214bfb07ff2630c6dc06e4c9b17a903bf73e82a390723f201bcf30ec7bf2"
+        },
+        {
+          "id": 3,
+          "title": "New panel",
+          "type": "table",
+          "topics": [
+            "customers"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 7,
+          "title": "New panel",
+          "type": "timeseries",
+          "topics": [
+            "customers"
+          ],
+          "query_sha256": "887f667a1100ef9cd591539530cb38404367accb88398985501f51cfda6525a2"
+        },
+        {
+          "id": 2,
+          "title": "Tabelão",
+          "type": "table",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "4ac5ba0a43a828ee20927acf86ec9518bff32d69b3e16d20ad741546ece7db95"
+        },
+        {
+          "id": 8,
+          "title": "New panel",
+          "type": "table",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": "5b2dab197001cea182d6b1b0e675047c876a52b98cf65f68748afa230395f7c5"
+        },
+        {
+          "id": 9,
+          "title": "New panel",
+          "type": "table",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": "8c6c08f32bd14bab43b5bb597cae16db5dca9542c1cca23dff35f202dec4a8f7"
+        },
+        {
+          "id": 12,
+          "title": "Por ano",
+          "type": "timeseries",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": "1a8a5b6803966e4f76efada6a32b8c147e5a8a1579dc29996ef0a5fec910c197"
+        },
+        {
+          "id": 11,
+          "title": "Por gênero",
+          "type": "timeseries",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 13,
+          "title": "Por grupo / gênero",
+          "type": "timeseries",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 14,
+          "title": "Por grupo / gênero / ano",
+          "type": "timeseries",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 15,
+          "title": "Por grupo / gênero / tamanho",
+          "type": "timeseries",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 16,
+          "title": "Por coleção",
+          "type": "timeseries",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 17,
+          "title": "Por grupo / gênero / coleção",
+          "type": "timeseries",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 18,
+          "title": "Por coleção / ano",
+          "type": "timeseries",
+          "topics": [
+            "inventory"
+          ],
+          "query_sha256": null
+        }
+      ]
+    },
+    {
+      "title": "aaaaa",
+      "uid": "adsmjwm",
+      "version": 9,
+      "export_sha256": "004f3b3f2eaed91bf717062f9947f22cb65cac5295105db47860f47351e2a43a",
+      "panels": [
+        {
+          "id": 1,
+          "title": "Vendas por coleção / estação",
+          "type": "barchart",
+          "topics": [
+            "sales",
+            "inventory"
+          ],
+          "query_sha256": "b228f24bc6d6022643d8b10c0db381bb8d5f916ac33462d8ba51c3ef9762c69f"
+        },
+        {
+          "id": 3,
+          "title": "Vendas por coleção / ano",
+          "type": "barchart",
+          "topics": [
+            "sales",
+            "inventory"
+          ],
+          "query_sha256": "8ab838c27b5b2121643eb65d5e06f0937ccd0a1e2ad5eca031eb7b3a7fffc4cd"
+        },
+        {
+          "id": 2,
+          "title": "New panel",
+          "type": "barchart",
+          "topics": [
+            "sales",
+            "inventory"
+          ],
+          "query_sha256": "6e23b5968eb5e1246b24cd1d3ac94a93401405b4f4936c5364005a37fc3fd652"
+        },
+        {
+          "id": 4,
+          "title": "Vendas por coleção / ano",
+          "type": "barchart",
+          "topics": [
+            "sales",
+            "inventory"
+          ],
+          "query_sha256": "ee391eeb5c6326e8d4a8fb36e2a409354ce2122589e55e8134ec76e2c18e347c"
+        }
+      ]
+    },
+    {
+      "title": "Milon · Recorrência e prioridade de clientes",
+      "uid": "a55c852e-1677-4d82-9d7c-1e896016c5bb",
+      "version": 7,
+      "export_sha256": "76adc88e0874fa0b8f89c55ba1ab6b9fc8eaabda6dbd856340dccd4f0727f872",
+      "panels": [
+        {
+          "id": 7,
+          "title": "Fila, abordagens e retorno às compras",
+          "type": "volkovlabs-echarts-panel",
+          "topics": [
+            "customers",
+            "marketing"
+          ],
+          "query_sha256": "be300ec79a5575db3ee42c8e572431e75fdb0460c8daa52d3b7fc688feba994a"
+        },
+        {
+          "id": 2,
+          "title": "Base de compras · antes do histórico de contatos",
+          "type": "table",
+          "topics": [
+            "customers",
+            "marketing"
+          ],
+          "query_sha256": "84d6246ebca4b1055ebd3f7fe69ed98797a46b51e80357853692387a1ac82d8e"
+        },
+        {
+          "id": 3,
+          "title": "Atualização e referência",
+          "type": "table",
+          "topics": [
+            "customers",
+            "marketing"
+          ],
+          "query_sha256": "6c085a4c8d9bd2526a7cd678b585816eca11a3c05377cdb5a87aebb422572a85"
+        },
+        {
+          "id": 6,
+          "title": "Responsáveis pela base · antes do histórico de contatos",
+          "type": "table",
+          "topics": [
+            "customers",
+            "marketing"
+          ],
+          "query_sha256": "3b23bd4b7242d6b2dc5b79599b234ab9572b75e42354808f5b55065dd5e43c76"
+        }
+      ]
+    },
+    {
+      "title": "Vendedoras",
+      "uid": "adzbs6p",
+      "version": 9,
+      "export_sha256": "df71b66a21e77f31a8e64cbe2a95f2cbedafec1ba9a7fa2966a123c0e4934e3d",
+      "panels": [
+        {
+          "id": 24,
+          "title": "Resultados por vendedor",
+          "type": "table",
+          "topics": [
+            "sellers"
+          ],
+          "query_sha256": "9769b5a5c04bf1f991bfbdc834b951e422086d7a8752532a11abf9cbce846abf"
+        },
+        {
+          "id": 11,
+          "title": "Geral",
+          "type": "row",
+          "topics": [
+            "sellers"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 23,
+          "title": "Vendas do dia",
+          "type": "table",
+          "topics": [
+            "sellers"
+          ],
+          "query_sha256": "3d3b3ef8c9d63304adb5318093efda8c6e2b968965840e898aff2eba4dfa0d3a"
+        },
+        {
+          "id": 12,
+          "title": "Vendas por vendedora",
+          "type": "barchart",
+          "topics": [
+            "sellers"
+          ],
+          "query_sha256": "84f1d0fb709106c90b1249b362a36e8384a6618ac80254372fbe7f18010c4162"
+        },
+        {
+          "id": 13,
+          "title": "Vendas por vendedora",
+          "type": "trend",
+          "topics": [
+            "sellers"
+          ],
+          "query_sha256": "f5cb1570df3a31a71258e56442bce93088608834567d2261e53e2904a1bebd67"
+        },
+        {
+          "id": 16,
+          "title": "Clientes",
+          "type": "table",
+          "topics": [
+            "sellers"
+          ],
+          "query_sha256": "902d68095812a733fab6fb9c39dcf2159e9a1d60f9795f0cc2e443a618eda8ff"
+        },
+        {
+          "id": 20,
+          "title": "Preço médio",
+          "type": "barchart",
+          "topics": [
+            "sellers"
+          ],
+          "query_sha256": "148c541192973c79817afe7e31a2f2dcc2e5c1efc27265994d00d8d679bc2884"
+        },
+        {
+          "id": 22,
+          "title": "Ticket médio",
+          "type": "barchart",
+          "topics": [
+            "sellers"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 21,
+          "title": "PA",
+          "type": "barchart",
+          "topics": [
+            "sellers"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 25,
+          "title": "Taxa de cadastros (atendimentos com cliente cadastrado)",
+          "type": "barchart",
+          "topics": [
+            "sellers"
+          ],
+          "query_sha256": null
+        }
+      ]
+    },
+    {
+      "title": "Vendas",
+      "uid": "3f996999-82ce-412d-a0a2-582f73b4dba8",
+      "version": 207,
+      "export_sha256": "39472a8e791e2c0cdb3a1743d416125cc21684d3106bed9e6234f407ccd25b01",
+      "panels": [
+        {
+          "id": 11,
+          "title": "Geral",
+          "type": "row",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 6,
+          "title": "Inside day cumulative sales",
+          "type": "trend",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "dee09841711fb924e16beb5c9333613701b2d006efb6eda8abac2891932db583"
+        },
+        {
+          "id": 3,
+          "title": "Intraday sales",
+          "type": "gauge",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "e34a6d8c10230bd72775c106b7f8081db72c656977fd585cd2ad78e0cb39d55a"
+        },
+        {
+          "id": 8,
+          "title": "Month to date cumulative sales",
+          "type": "trend",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "66c3a19dca1161d64afa5ec4039385674a71478acc0976de185758b9ad0ffa64"
+        },
+        {
+          "id": 5,
+          "title": "Monthly sales vs. last month",
+          "type": "gauge",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "f0bcc0e74e1aeb97300c68f83df941c7efffae417fd17601560af31816d72b56"
+        },
+        {
+          "id": 32,
+          "title": "Month to date and forecast",
+          "type": "trend",
+          "topics": [
+            "forecast"
+          ],
+          "query_sha256": "dc276872928faba296a397a31b39951bbb863217714026c7532fb2d1e3bdf84f"
+        },
+        {
+          "id": 31,
+          "title": "Monthly sales forecast",
+          "type": "gauge",
+          "topics": [
+            "forecast"
+          ],
+          "query_sha256": "df5a3ad94ef1b99d04b24a7f82cb25c55c22d3961b0802d29ffc7d57d5af9393"
+        },
+        {
+          "id": 33,
+          "title": "Month to date and forecast",
+          "type": "trend",
+          "topics": [
+            "forecast"
+          ],
+          "query_sha256": "e9c58d15432c74e8a1ae66c81b58672284951fbf5d5e374812df93a63a14877d"
+        },
+        {
+          "id": 23,
+          "title": "Vendas do dia",
+          "type": "table",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "b90dc10f2436d282a6adbdca325585259ae430e2a25c02354fa05f06d0c624ae"
+        },
+        {
+          "id": 24,
+          "title": "Resultados por vendedor no mês",
+          "type": "table",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "d516d6425645b49113fc3f4310d41362637718abafd6f79a3975cf56d5763dd7"
+        },
+        {
+          "id": 9,
+          "title": "Gross sales",
+          "type": "barchart",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "430cbb491db3acbe57602981599db611da27e7c5025a4048289d1628a0291fa9"
+        },
+        {
+          "id": 14,
+          "title": "Gross sales",
+          "type": "barchart",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "0ce077744cd93e283e4edefd47443bf1fc827a4da6c58bde6a488fcce7f2051b"
+        },
+        {
+          "id": 15,
+          "title": "Gross sales until the same say in month",
+          "type": "barchart",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "16e8b3a63463bf89ac75686cdae9d18d6c9f328cfc7ec7beb2ddc246acc3e198"
+        },
+        {
+          "id": 1,
+          "title": "Net sales in the last 90 days",
+          "type": "timeseries",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "261cb1bbf6bf95a76fa01d86c34a08ee8592434b4b2f2f47cf68a958b021b00d"
+        },
+        {
+          "id": 2,
+          "title": "Net sales table",
+          "type": "table",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "014a0085e53c0e39db6bb1be6b2edcde437f42a8a004ddb5f24baab263bddca0"
+        },
+        {
+          "id": 7,
+          "title": "Recebíveis por prazo",
+          "type": "table",
+          "topics": [
+            "receivables"
+          ],
+          "query_sha256": "46b83247f4235b5eba67f7bfe3a34b34d006b1a30d5013a83945a67a0d3257cc"
+        },
+        {
+          "id": 12,
+          "title": "Vendas por vendedora",
+          "type": "barchart",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "84f1d0fb709106c90b1249b362a36e8384a6618ac80254372fbe7f18010c4162"
+        },
+        {
+          "id": 13,
+          "title": "Vendas por vendedora",
+          "type": "trend",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "f5cb1570df3a31a71258e56442bce93088608834567d2261e53e2904a1bebd67"
+        },
+        {
+          "id": 16,
+          "title": "Clientes",
+          "type": "table",
+          "topics": [
+            "customers"
+          ],
+          "query_sha256": "902d68095812a733fab6fb9c39dcf2159e9a1d60f9795f0cc2e443a618eda8ff"
+        },
+        {
+          "id": 19,
+          "title": "Cohort analysis",
+          "type": "table",
+          "topics": [
+            "customers"
+          ],
+          "query_sha256": "ceb7df2fb3fdd2a2ae524a6f9421b84eeb1ed546605aadeb5afd40461f9cbea5"
+        },
+        {
+          "id": 20,
+          "title": "Preço médio",
+          "type": "barchart",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "93cf78147906f7e6963c3419d66398f06f6111e95db60329dd61fe09e105eaf5"
+        },
+        {
+          "id": 22,
+          "title": "Ticket médio",
+          "type": "barchart",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 21,
+          "title": "PA",
+          "type": "barchart",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 25,
+          "title": "Taxa de cadastros (atendimentos com cliente cadastrado)",
+          "type": "barchart",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 27,
+          "title": "Time window",
+          "type": "barchart",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "4ac5ba0a43a828ee20927acf86ec9518bff32d69b3e16d20ad741546ece7db95"
+        },
+        {
+          "id": 26,
+          "title": "Entire period",
+          "type": "barchart",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "6733088eea1b091cfaa6e4e1b2064db8550552428a0dce27a11a665f0ba76f9f"
+        },
+        {
+          "id": 28,
+          "title": "Vendas do dia",
+          "type": "timeseries",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 29,
+          "title": "Vendas do dia",
+          "type": "table",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": null
+        },
+        {
+          "id": 35,
+          "title": "Indicadores",
+          "type": "table",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "95635324a0e2ec3783c25f6c62ab2ca3a9383ee822af5c77c8554f45fb55500d"
+        },
+        {
+          "id": 30,
+          "title": "Histograma valor",
+          "type": "barchart",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "b46adbfcf69aa21703caa59ab9b6b59c148b409a163e6c3b1121f7ca54cc62d5"
+        },
+        {
+          "id": 34,
+          "title": "Histograma quantidade",
+          "type": "barchart",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "b46adbfcf69aa21703caa59ab9b6b59c148b409a163e6c3b1121f7ca54cc62d5"
+        },
+        {
+          "id": 36,
+          "title": "Time window",
+          "type": "table",
+          "topics": [
+            "sales"
+          ],
+          "query_sha256": "4ac5ba0a43a828ee20927acf86ec9518bff32d69b3e16d20ad741546ece7db95"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,610 @@
+{
+  "milon": {
+    "normalization": {
+      "category_source": "GRUPO",
+      "category_rules": [
+        {
+          "label": "Vestido",
+          "contains": [
+            "VESTIDO"
+          ]
+        },
+        {
+          "label": "Conjunto",
+          "contains": [
+            "CONJUNTO"
+          ]
+        },
+        {
+          "label": "Camiseta",
+          "contains": [
+            "CAMISETA"
+          ]
+        },
+        {
+          "label": "Blusa",
+          "contains": [
+            "BLUSA"
+          ]
+        },
+        {
+          "label": "Bermuda",
+          "contains": [
+            "BERMUDA"
+          ]
+        },
+        {
+          "label": "Casaco",
+          "contains": [
+            "CASACO"
+          ]
+        },
+        {
+          "label": "Short-saia",
+          "contains": [
+            "SHORT-SAIA"
+          ]
+        },
+        {
+          "label": "Short",
+          "contains": [
+            "SHORT"
+          ]
+        },
+        {
+          "label": "Legging",
+          "contains": [
+            "LEGGING"
+          ]
+        },
+        {
+          "label": "Macaquinho",
+          "contains": [
+            "MACAQUINHO"
+          ]
+        },
+        {
+          "label": "Body",
+          "contains": [
+            "BODY"
+          ]
+        },
+        {
+          "label": "Polo",
+          "contains": [
+            "POLO"
+          ]
+        },
+        {
+          "label": "Regata",
+          "contains": [
+            "REGATA"
+          ]
+        },
+        {
+          "label": "Pijama",
+          "contains": [
+            "PIJAMA"
+          ]
+        },
+        {
+          "label": "Macacão",
+          "contains": [
+            "MACACÃO"
+          ]
+        },
+        {
+          "label": "Underwear",
+          "contains": [
+            "UNDERWEAR",
+            "CALCINHA"
+          ]
+        },
+        {
+          "label": "Camisa",
+          "contains": [
+            "CAMISA"
+          ]
+        },
+        {
+          "label": "Saia",
+          "contains": [
+            "SAIA"
+          ]
+        },
+        {
+          "label": "Linha de banho",
+          "contains": [
+            "LINHA DE BANHO"
+          ]
+        },
+        {
+          "label": "Jaqueta",
+          "contains": [
+            "JAQUETA"
+          ]
+        },
+        {
+          "label": "Calçados",
+          "contains": [
+            "SANDÁLIA",
+            "TÊNIS",
+            "SAPATO",
+            "CALÇADO"
+          ]
+        },
+        {
+          "label": "Calça",
+          "contains": [
+            "CALÇA"
+          ]
+        }
+      ],
+      "category_fallback": "Outros",
+      "replacements": [
+        {
+          "source": "jeans",
+          "label": "Denim"
+        }
+      ]
+    },
+    "behavior": {
+      "stock": {
+        "balance": "on_hand",
+        "minimum": 1,
+        "whole_units": true,
+        "allow_untracked": false,
+        "classification": {
+          "scheme": "MARCA",
+          "contains": "Milon"
+        }
+      },
+      "media": {
+        "image_paths": [
+          "https://grupokyly.vteximg.com.br/arquivos/ids/",
+          "https://faststorelojamilon.vtexassets.com/arquivos/ids/",
+          "https://sults-bucket.s3.amazonaws.com/milon/MarketingModelo/"
+        ],
+        "sku_selector": "$milon_color",
+        "photo_tags": {
+          "model": [
+            "MarketingModelo",
+            "modelo",
+            "model",
+            "lookbook",
+            "lifestyle"
+          ],
+          "complete": [
+            "conjunto",
+            "set",
+            "look",
+            "completo",
+            "complete"
+          ],
+          "part": [
+            "short",
+            "shorts",
+            "bermuda",
+            "regata",
+            "blusa",
+            "camisa",
+            "camiseta",
+            "calça",
+            "calca",
+            "parte",
+            "detalhe"
+          ]
+        },
+        "sku_formats": [
+          {
+            "separator": "."
+          },
+          {
+            "separator": "-",
+            "numeric_reference": true
+          }
+        ]
+      },
+      "presentation": {
+        "primary_filter": "audience",
+        "secondary_filters": [
+          "category",
+          "variant:TAMANHO"
+        ],
+        "quick_add": "variant:TAMANHO",
+        "multi_select": [
+          "variant:TAMANHO"
+        ],
+        "remembered_filter": "variant:TAMANHO",
+        "retention_months": 6,
+        "multi_select_labels": {
+          "variant:TAMANHO": "Tamanhos"
+        },
+        "legacy_storage_namespace": "franquiliza:sizes:v1"
+      },
+      "variant_defaults": {
+        "TAMANHO": "Único"
+      },
+      "derived_facets": {
+        "audience": [
+          {
+            "label": "Meninas",
+            "fields": [
+              "classification:GÊNERO",
+              "classification:GENERO"
+            ],
+            "contains": [
+              "femin",
+              "menina"
+            ]
+          },
+          {
+            "label": "Meninos",
+            "fields": [
+              "classification:GÊNERO",
+              "classification:GENERO"
+            ],
+            "contains": [
+              "mascul",
+              "menino"
+            ]
+          },
+          {
+            "label": "Bebês",
+            "fields": [
+              "$name",
+              "category",
+              "classification:GÊNERO",
+              "classification:GENERO"
+            ],
+            "contains": [
+              "bebe",
+              "baby",
+              "recem"
+            ]
+          },
+          {
+            "label": "Bebês",
+            "fields": [
+              "variant:TAMANHO"
+            ],
+            "equals": [
+              "rn",
+              "pp",
+              "p",
+              "m",
+              "g",
+              "gg",
+              "xg",
+              "xgg",
+              "xxg",
+              "recemnascido",
+              "recém nascido",
+              "pequeno",
+              "medio",
+              "grande"
+            ],
+            "value_format": "age_in_months"
+          }
+        ]
+      },
+      "projection": {
+        "size": {
+          "fields": [
+            "variant:TAMANHO"
+          ],
+          "fallback": "Único"
+        },
+        "color": {
+          "fields": [
+            "variant:COR"
+          ],
+          "fallback": ""
+        },
+        "category": {
+          "fields": [
+            "classification:CATEGORIA"
+          ],
+          "fallback": ""
+        },
+        "brand": {
+          "fields": [
+            "classification:MARCA"
+          ],
+          "fallback": ""
+        },
+        "collection": {
+          "fields": [
+            "classification:COLEÇÃO",
+            "classification:COLECAO"
+          ],
+          "fallback": ""
+        },
+        "gender": {
+          "fields": [
+            "classification:GÊNERO",
+            "classification:GENERO"
+          ],
+          "fallback": ""
+        }
+      },
+      "legacy_variant": "TAMANHO",
+      "seasonal": {
+        "collection_fields": [
+          "classification:COLEÇÃO",
+          "classification:COLECAO"
+        ],
+        "families": {
+          "MI": "Inverno",
+          "MAV": "Alto verão",
+          "MESI": "Essencial inverno",
+          "MV": "Verão",
+          "MO": "Outono",
+          "MESV": "Essencial verão"
+        },
+        "grade_fields": [
+          {
+            "fields": [
+              "classification:GRUPO"
+            ],
+            "rules": [
+              {
+                "label": "VESTIDO",
+                "contains": [
+                  "VESTIDO"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "CONJUNTO",
+                "contains": [
+                  "CONJUNTO"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "CAMISETA",
+                "contains": [
+                  "CAMISETA"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "BLUSA",
+                "contains": [
+                  "BLUSA"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "BERMUDA",
+                "contains": [
+                  "BERMUDA"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "CASACO",
+                "contains": [
+                  "CASACO"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "SHORT-SAIA",
+                "contains": [
+                  "SHORT-SAIA"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "SHORT",
+                "contains": [
+                  "SHORT"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "LEGGING",
+                "contains": [
+                  "LEGGING"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "MACAQUINHO",
+                "contains": [
+                  "MACAQUINHO"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "BODY",
+                "contains": [
+                  "BODY"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "POLO",
+                "contains": [
+                  "POLO"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "REGATA",
+                "contains": [
+                  "REGATA"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "PIJAMA",
+                "contains": [
+                  "PIJAMA"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "MACACAO",
+                "contains": [
+                  "MACACÃO"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "UNDERWEAR",
+                "contains": [
+                  "UNDERWEAR",
+                  "CALCINHA"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "CAMISA",
+                "contains": [
+                  "CAMISA"
+                ],
+                "excludes": [
+                  "CAMISETA"
+                ]
+              },
+              {
+                "label": "SAIA",
+                "contains": [
+                  "SAIA"
+                ],
+                "excludes": [
+                  "SHORT"
+                ]
+              },
+              {
+                "label": "LINHA DE BANHO",
+                "contains": [
+                  "LINHA DE BANHO"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "JAQUETA",
+                "contains": [
+                  "JAQUETA"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "CALCADOS",
+                "contains": [
+                  "SANDÁLIA",
+                  "TÊNIS",
+                  "SAPATO",
+                  "CALÇADO"
+                ],
+                "excludes": []
+              },
+              {
+                "label": "CALCA",
+                "contains": [
+                  "CALÇA"
+                ],
+                "excludes": []
+              }
+            ],
+            "fallback": "OUTROS"
+          },
+          {
+            "fields": [
+              "variant:TAMANHO"
+            ]
+          },
+          {
+            "fields": [
+              "classification:GÊNERO",
+              "classification:GENERO"
+            ]
+          }
+        ],
+        "classification_source": "Tabelão (adpmsjl), painel 20, consulta A, versão 69"
+      },
+      "customer_traits": {
+        "sizes": {
+          "label": "Tamanhos por categoria",
+          "fields": [
+            "variant:TAMANHO"
+          ],
+          "detail_fields": [
+            "classification:CATEGORIA",
+            "classification:TIPO"
+          ]
+        },
+        "categories": {
+          "label": "Categorias",
+          "fields": [
+            "classification:CATEGORIA",
+            "classification:TIPO"
+          ]
+        },
+        "types": {
+          "label": "Tipos",
+          "fields": [
+            "classification:TIPO"
+          ]
+        },
+        "styles": {
+          "label": "Estilos",
+          "fields": [
+            "classification:ESTILO"
+          ]
+        },
+        "seasons": {
+          "label": "Estações e coleções",
+          "fields": [
+            "classification:ESTAÇÃO",
+            "classification:ESTACAO",
+            "classification:COLEÇÃO",
+            "classification:COLECAO"
+          ]
+        }
+      },
+      "recommendation_fields": {
+        "TAMANHO": {
+          "fields": [
+            "variant:TAMANHO"
+          ]
+        },
+        "CATEGORIA": {
+          "fields": [
+            "classification:CATEGORIA",
+            "classification:TIPO"
+          ]
+        },
+        "TIPO": {
+          "fields": [
+            "classification:TIPO"
+          ]
+        },
+        "ESTILO": {
+          "fields": [
+            "classification:ESTILO"
+          ]
+        },
+        "COLEÇÃO": {
+          "fields": [
+            "classification:ESTAÇÃO",
+            "classification:ESTACAO",
+            "classification:COLEÇÃO",
+            "classification:COLECAO"
+          ]
+        }
+      },
+      "customer_preferences": [
+        {
+          "dimension": "TAMANHO",
+          "group_by": "CATEGORIA",
+          "max_age_days": 183
+        }
+      ]
+    }
+  }
+}

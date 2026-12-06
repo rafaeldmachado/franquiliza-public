@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe35261112345678000195550010000000101000000103" versao="4.00">
+      <ide><mod>55</mod><serie>1</serie><nNF>10</nNF><dhEmi>2026-11-18T10:00:00-03:00</dhEmi></ide>
+      <emit><CNPJ>12345678000195</CNPJ><xNome>Fornecedor fictício</xNome></emit>
+      <dest><CNPJ>01234567000189</CNPJ></dest>
+      <det nItem="1">
+        <prod><cProd>FOR-001</cProd><cEAN>7891234567895</cEAN><xProd>Camiseta sintética</xProd><uCom>UN</uCom><qCom>4.0000</qCom></prod>
+      </det>
+      <total><ICMSTot><vNF>100.00</vNF></ICMSTot></total>
+      <cobr>
+        <dup><nDup>001</nDup><dVenc>2026-12-18</dVenc><vDup>50.00</vDup></dup>
+        <dup><nDup>002</nDup><dVenc>2027-01-17</dVenc><vDup>50.00</vDup></dup>
+      </cobr>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt><chNFe>35261112345678000195550010000000101000000103</chNFe></infProt>
+  </protNFe>
+</nfeProc>

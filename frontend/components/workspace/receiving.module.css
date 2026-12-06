@@ -1,0 +1,88 @@
+.stack,
+.compact {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+
+.compact {
+  gap: 8px;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  gap: 12px;
+  align-items: end;
+  min-width: 0;
+}
+
+.actions,
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.toolbar {
+  justify-content: space-between;
+}
+
+.grow {
+  flex: 1 1 230px;
+  min-width: 0;
+}
+
+.group {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  padding-block: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.group h3,
+.group h4,
+.stack p,
+.compact p {
+  margin: 0;
+}
+
+.group h3,
+.group h4 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.fiscalKey {
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+
+.details {
+  display: grid;
+  gap: 3px;
+  overflow-wrap: anywhere;
+}
+
+.details small {
+  color: var(--text-muted);
+}
+
+.issues {
+  padding-inline-start: 20px;
+  overflow-wrap: anywhere;
+}
+
+.status {
+  white-space: nowrap;
+}
+
+.download {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  text-decoration: underline;
+}

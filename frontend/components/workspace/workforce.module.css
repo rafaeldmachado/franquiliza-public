@@ -1,0 +1,64 @@
+.flow {
+  display: grid;
+  gap: var(--space-4);
+  min-width: 0;
+}
+.metrics {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+}
+.warningList {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding-inline-start: var(--space-5);
+}
+.kiosk {
+  background: var(--fq-frame);
+  min-height: 100dvh;
+  padding: var(--space-4);
+  display: grid;
+  place-items: center;
+}
+.station {
+  width: min(100%, 34rem);
+  display: grid;
+  gap: var(--space-4);
+}
+.wide {
+  width: min(100%, 60rem);
+}
+.station header {
+  padding: var(--space-4) var(--space-5);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-surface);
+}
+.station header span,
+.station > small {
+  color: var(--text-secondary);
+}
+.station h1 {
+  margin: 4px 0 0;
+  font-size: 1.4rem;
+}
+.kioskActions {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-block: var(--space-3);
+}
+.clock {
+  font-size: 1.5rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.pinForm {
+  display: grid;
+  gap: var(--space-3);
+  margin-block: var(--space-3);
+}
+.pinForm p {
+  margin: 0;
+}

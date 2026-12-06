@@ -1,0 +1,157 @@
+[
+  {
+    "name": "arc-motion-tokens",
+    "registry": "https://uiarc.dev/r/arc-motion-tokens.json",
+    "sha256": "17f6e7011d19d69f2b00518e873797be9bfb5747c9260b95ab49aafbda6aa72b"
+  },
+  {
+    "name": "arc-foundation",
+    "registry": "https://uiarc.dev/r/arc-foundation.json",
+    "sha256": "6daa7119cf2bded8539bcade3ca79f680377c55a16f28e124cbce2929d0004e1"
+  },
+  {
+    "name": "button",
+    "registry": "https://uiarc.dev/r/button.json",
+    "sha256": "71ff0c80c643821b9ef193011448ffefca475a5c034f7f2d5d659856da1038ec"
+  },
+  {
+    "name": "card",
+    "registry": "https://uiarc.dev/r/card.json",
+    "sha256": "f1363b22049dc4cbead4e10ecadae821bcf1755df12effb7e1275a0d9bdcd191"
+  },
+  {
+    "name": "animated-counter",
+    "registry": "https://uiarc.dev/r/animated-counter.json",
+    "sha256": "01046ee4db66aa33671f460ee76bbae54db7b0059a9ccde4b77da4548ac5453a"
+  },
+  {
+    "name": "metric-card",
+    "registry": "https://uiarc.dev/r/metric-card.json",
+    "sha256": "e068e8a22452cceecfab21acd8eccf7347bedee1a02ac736e2744702078deb87"
+  },
+  {
+    "name": "badge",
+    "registry": "https://uiarc.dev/r/badge.json",
+    "sha256": "6233660810d6d4aa4b5869db8daf41a41460bbf3904abd2ebc35bac56c3c43b9"
+  },
+  {
+    "name": "input",
+    "registry": "https://uiarc.dev/r/input.json",
+    "sha256": "9e3c9e00818f799f496934a9f76ab2195132bc112575c4f7bfdb409ec5b0a4e7"
+  },
+  {
+    "name": "search-field",
+    "registry": "https://uiarc.dev/r/search-field.json",
+    "sha256": "f6024b474eebae508f503ea5ebb6186b7efd4ed4edb4de87428e8712bb72dfda"
+  },
+  {
+    "name": "select",
+    "registry": "https://uiarc.dev/r/select.json",
+    "sha256": "7bcfa2f43efbb0a27e708dd819472f7ca5430c343e01843d5389a64f2645b5b1"
+  },
+  {
+    "name": "checkbox",
+    "registry": "https://uiarc.dev/r/checkbox.json",
+    "sha256": "5aa9d53a1edfcc2513be339b976282296684d2ffa8622eca7abe1b0428ccce13"
+  },
+  {
+    "name": "alert",
+    "registry": "https://uiarc.dev/r/alert.json",
+    "sha256": "5e9e750068e7c7b796c16363bf4ab72422d10f47828382c0493a185dcb264fed"
+  },
+  {
+    "name": "empty-state",
+    "registry": "https://uiarc.dev/r/empty-state.json",
+    "sha256": "0b841ed91e404f487048cba566b8e56fe100a54753dc6811dc355d048c04354b"
+  },
+  {
+    "name": "skeleton",
+    "registry": "https://uiarc.dev/r/skeleton.json",
+    "sha256": "fffd7f13887b486a78cfd08ce22f8c96e25f95f159d00de4aa8582726438fce3"
+  },
+  {
+    "name": "sortable-data-table",
+    "registry": "https://uiarc.dev/r/sortable-data-table.json",
+    "sha256": "f6fd5c9453bf314ff45b708aa0c3c76de737300cd81aa8bc30fcf96217f24eb5"
+  },
+  {
+    "name": "line-chart",
+    "registry": "https://uiarc.dev/r/line-chart.json",
+    "sha256": "ec4a4b7095dab32a40be5f541a87498937ddb72f620784c02f860ae49d5cfd57"
+  },
+  {
+    "name": "progress",
+    "registry": "https://uiarc.dev/r/progress.json",
+    "sha256": "35c40452d0fb32047aa4a8c89a71e109ecc04fd75d6a1cf6307db8baa511496e"
+  },
+  {
+    "name": "avatar",
+    "registry": "https://uiarc.dev/r/avatar.json",
+    "sha256": "8d128c779fa302d8ed8997b3380d651da4f7e8000ff2f65929c7d25c7f573d7d"
+  },
+  {
+    "name": "dialog",
+    "registry": "https://uiarc.dev/r/dialog.json",
+    "sha256": "46fd0e14247ec0b9f3b21d6e04e0aefd3eed77cfd9dfef02414e3b69d38ba0e9"
+  },
+  {
+    "name": "textarea",
+    "registry": "https://uiarc.dev/r/textarea.json",
+    "sha256": "4e07b7b1d382ed0fc316c19cb978ef23d58639d64f2a5597bac866783b440d31"
+  },
+  {
+    "name": "calendar",
+    "registry": "https://uiarc.dev/r/calendar.json",
+    "sha256": "97cdc975075bb6b63f872fa1ca842a20c51f2b82e54b22d36e8edb488a127d27"
+  },
+  {
+    "name": "date-picker",
+    "registry": "https://uiarc.dev/r/date-picker.json",
+    "sha256": "62f60f3435fb93d978f0403bf380771c93408120c2aa99c6049951d165534bd3"
+  },
+  {
+    "name": "user-menu",
+    "registry": "https://uiarc.dev/r/user-menu.json",
+    "sha256": "d491f999b86010386deeb937d7b688965b3a89abba15fb5d08141a9e0106213d"
+  },
+  {
+    "name": "drawer",
+    "registry": "https://uiarc.dev/r/drawer.json",
+    "sha256": "81e1fe83a9c4965ab19d677760033d015bd0707752b4acbfa99db25d5ca35f2f"
+  },
+  {
+    "name": "switch",
+    "registry": "https://uiarc.dev/r/switch.json",
+    "sha256": "960f492284d73274c42b012a5ea40119be2f1d5ff51cbc66dd1778ddcc289be3"
+  },
+  {
+    "name": "gauge",
+    "registry": "https://uiarc.dev/r/gauge.json",
+    "sha256": "9d6abf8090a5f0e0ec22cac871bfbec5af0c4f824091c0d6bc698880320bbb01"
+  },
+  {
+    "name": "segmented-control",
+    "registry": "https://uiarc.dev/r/segmented-control.json",
+    "sha256": "4ce2bbe7d294de277013aa8900a38345a61e103e29df7729d9f70cf36fd212d8"
+  },
+  {
+    "name": "tabs",
+    "registry": "https://uiarc.dev/r/tabs.json",
+    "sha256": "e2e8fa7fc587df1582072bf51d38fc38768d3766dcb61219aa4b2c88089d88d4"
+  },
+  {
+    "name": "date-range-picker",
+    "registry": "https://uiarc.dev/r/date-range-picker.json",
+    "sha256": "a82594880eed372d56591cdc98bebce90c38e4f6a231ab8952b88ddaf3d1c6a4"
+  },
+  {
+    "name": "tooltip",
+    "registry": "https://uiarc.dev/r/tooltip.json",
+    "sha256": "7348cccf3b922ae40885e72e58a1b5bc42a2af27a69b4c033db483f217887bc0"
+  },
+  {
+    "name": "breadcrumb",
+    "registry": "https://uiarc.dev/r/breadcrumb.json",
+    "sha256": "ea4ba44dd073f5efa660e5543107b66cb53e37ed6c21d77f21ab8f1c81a6b862"
+  }
+]
